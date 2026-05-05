@@ -174,6 +174,7 @@ date.textContent = currentYear;
 /* ═══════════════════════════════════════════
    SMOOTH SCROLL — offset for fixed navbar
 ═══════════════════════════════════════════ */
+
 document.querySelectorAll('a[href^="#"]').forEach((anchor) => {
   anchor.addEventListener("click", (e) => {
     const target = document.querySelector(anchor.getAttribute("href"));
