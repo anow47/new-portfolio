@@ -467,7 +467,7 @@ h2 {
 ═══════════════════════════════════════════ */
 .skills-grid {
   display: grid;
-  grid-template-columns: repeat(auto-fill, minmax(130px, 1fr));
+  grid-template-columns: repeat(auto-fill, minmax(150px, 1fr));
   gap: 0.875rem;
 }
 
@@ -642,43 +642,13 @@ h2 {
   gap: 4rem;
   align-items: center;
 }
-
-.about-visual {
-  aspect-ratio: 1;
-  border-radius: 20px;
-  background: var(--bg3);
-  border: 1px solid var(--border);
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  font-family: "Syne", sans-serif;
-  font-size: clamp(3.5rem, 6vw, 5rem);
-  font-weight: 800;
-  color: var(--accent2);
-  letter-spacing: -0.05em;
-  position: relative;
-  overflow: hidden;
-  user-select: none;
+/* Image Box  */
+.blob {
+  width: 100%;
 }
-
-.about-visual::before {
-  content: "";
-  position: absolute;
-  inset: 0;
-  background: radial-gradient(
-    circle at 30% 30%,
-    rgba(108, 99, 255, 0.18),
-    transparent 55%
-  );
-}
-
-.about-visual::after {
-  content: "";
-  position: absolute;
-  inset: -1px;
-  border-radius: 20px;
-  background: linear-gradient(135deg, rgba(108, 99, 255, 0.2), transparent 60%);
-  pointer-events: none;
+.img {
+  width: 40rem;
+  max-width: 100%;
 }
 
 .about-text p {

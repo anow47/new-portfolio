@@ -9,11 +9,12 @@
     />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link rel="icon" type="image/x-icon" href="./assets/images/portfolio-favicon.webp" />
     <link
     href="https://fonts.googleapis.com/css2?family=Syne:wght@400;500;600;700;800&family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;1,9..40,300&display=swap"
     rel="stylesheet"
     />
-    <link rel="stylesheet" href="style.css" />
+    <link rel="stylesheet" href="./assets/style.css" />
     <title>HamoudaDev Fullstack Nodejs Developer</title>
   </head>
   <body>
@@ -24,8 +25,8 @@
         <span></span><span></span><span></span>
       </button>
       <ul class="nav-links">
-        <li><a href="#skills">Skills</a></li>
         <li><a href="#work">Work</a></li>
+        <li><a href="#skills">Skills</a></li>
         <li><a href="#about">About</a></li>
         <li><a href="#contact">Contact</a></li>
         <li>
@@ -84,6 +85,16 @@
       </div>
     </section>
 
+    <!-- ── PROJECTS ── -->
+    <section id="work" class="section fade-in">
+      <div class="section-label">Portfolio</div>
+      <h2>Work &amp; Projects</h2>
+      <p class="section-sub">
+        A selection of things I've built. Each one taught me something new.
+      </p>
+      <div class="projects-grid"></div>
+    </section>
+
     <!-- ── SKILLS ── -->
     <section id="skills" class="section fade-in">
       <div class="section-label">Expertise</div>
@@ -92,36 +103,49 @@
         Technologies I use to build fast, accessible, and beautiful products.
       </p>
       <div class="skills-grid">
-        <div class="skill-chip"><span class="skill-dot"></span>HTML5</div>
-        <div class="skill-chip"><span class="skill-dot"></span>CSS3 / SCSS</div>
         <div class="skill-chip"><span class="skill-dot"></span>JavaScript</div>
         <div class="skill-chip"><span class="skill-dot"></span>React</div>
         <div class="skill-chip"><span class="skill-dot"></span>Next.js</div>
         <div class="skill-chip"><span class="skill-dot"></span>Express</div>
-        <div class="skill-chip">
-          <span class="skill-dot"></span>Tailwind CSS
-        </div>
-        <div class="skill-chip"><span class="skill-dot"></span>Git</div>
+        <div class="skill-chip"><span class="skill-dot"></span>TypeScript</div>
         <div class="skill-chip"><span class="skill-dot"></span>MongoDB</div>
         <div class="skill-chip"><span class="skill-dot"></span>Node.js</div>
-      </div>
-    </section>
-
-    <!-- ── PROJECTS ── -->
-    <section id="work" class="section fade-in">
-      <div class="section-label">Portfolio</div>
-      <h2>Work &amp; Projects</h2>
-      <p class="section-sub">
-        A selection of things I've built. Each one taught me something new.
-      </p>
-      <div class="projects-grid">
+        <div class="skill-chip"><span class="skill-dot"></span>Docker</div>
+        <div class="skill-chip"><span class="skill-dot"></span>System Design</div>
       </div>
     </section>
 
     <!-- ── ABOUT ── -->
     <section id="about" class="section fade-in">
       <div class="about-grid">
-        <div class="about-visual" aria-hidden="true">HM</div>
+        <svg
+            class="blob js-scroll fadeInUp"
+            viewBox="0 0 479 467"
+            xmlns="http://www.w3.org/2000/svg"
+            xmlns:xlink="http://www.w3.org/1999/xlink"
+          >
+            <mask id="mask0" mask-type="alpha">
+              <path
+                d="M9.19024 145.964C34.0253 76.5814 114.865 54.7299 184.111
+                29.4823C245.804 6.98884 311.86 -14.9503 370.735 14.143C431.207
+                44.026 467.948 107.508 477.191 174.311C485.897 237.229 454.931
+                294.377 416.506 344.954C373.74 401.245 326.068 462.801 255.442
+                466.189C179.416 469.835 111.552 422.137 65.1576 361.805C17.4835
+                299.81 -17.1617 219.583 9.19024 145.964Z"
+              >
+            </mask>
+            <g mask="url(#mask0)">
+              <path
+                d="M9.19024 145.964C34.0253 76.5814 114.865 54.7299 184.111
+                  29.4823C245.804 6.98884 311.86 -14.9503 370.735 14.143C431.207
+                  44.026 467.948 107.508 477.191 174.311C485.897 237.229 454.931
+                  294.377 416.506 344.954C373.74 401.245 326.068 462.801 255.442
+                  466.189C179.416 469.835 111.552 422.137 65.1576 361.805C17.4835
+                  299.81 -17.1617 219.583 9.19024 145.964Z"
+              />
+              <image class="img" x="0" y="0" href="./assets/images/Linkedin.webp" />
+            </g>
+    </svg>
         <div class="about-text">
           <div class="section-label">About me</div>
           <h2>Building the web, one component at a time</h2>
@@ -153,7 +177,7 @@
               <div class="stat-label">Full-stack expertise</div>
             </div>
             <div class="stat">
-              <div class="stat-num">3+</div>
+              <div class="stat-num">11+</div>
               <div class="stat-label">Technologies used</div>
             </div>
             <div class="stat">
@@ -256,9 +280,7 @@
             </div>
             <div>
               <div class="contact-card-label">Email</div>
-              <a href="mailto:hamouda@example.com" class="contact-card-value"
-                >hamouda@example.com</a
-              >
+              <a href="mailto:anow47@yahoo.com" class="contact-card-value">anow47@yahoo.com</a>
             </div>
           </div>
           <div class="contact-card">
@@ -306,7 +328,7 @@
         </div>
       </div>
     </section>
-
+    
     <!-- ── FOOTER ── -->
     <footer>
       <a href="#hero" class="footer-logo">{<span>Hamouda</span>Dev}</a>
@@ -320,8 +342,8 @@
       </div>
     </footer>
 
-    <script src="script.js"></script>
+    <script src="./assets/script.js"></script>
     <script src="https://cdn.jsdelivr.net/npm/contentful@latest/dist/contentful.browser.min.js"></script>
-    <script src="projects.js"></script>
+    <script src="./assets/projects.js"></script>
   </body>
 </html>
